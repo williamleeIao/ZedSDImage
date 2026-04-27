@@ -1,0 +1,375 @@
+Serial Number: D-012345 
+, log_time : 2026-04-21 08:37:58, 
+, response: Failed to connect to the device., 
+, Status: Failed, 
+, Time taken: 30.54 seconds
+, -----------------------------
+Serial Number: D-012345 
+, log_time : 2026-04-21 08:38:39, 
+, response: Failed to connect to the device., 
+, Status: Failed, 
+, Time taken: 25.18 seconds
+, -----------------------------
+Serial Number: D-012345 
+, log_time : 2026-04-21 08:40:19, 
+, response: total         used         free       shared      buffers
+
+Mem:        498200        30340       467860            0          256
+
+-/+ buffers:              30084       468116
+
+Swap:            0            0            0, 
+, Status: Passed, 
+, Time taken: 25.33 seconds
+, -----------------------------
+Serial Number: D-0123456 
+, log_time : 2026-04-21 08:58:44, 
+, response: Failed to connect to the device., 
+, Status: Failed, 
+, Time taken: 44.38 seconds
+, -----------------------------
+Serial Number: D-012345 
+, log_time : 2026-04-21 08:59:39, 
+, response: Failed to connect to the device., 
+, Status: Failed, 
+, Time taken: 28.60 seconds
+, -----------------------------
+Serial Number: D-0123545 
+, log_time : 2026-04-21 09:00:11, 
+, response: total         used         free       shared      buffers
+
+Mem:        498200        30440       467760            0          256
+
+-/+ buffers:              30184       468016
+
+Swap:            0            0            0, 
+, Status: Passed, 
+, Time taken: 26.07 seconds
+, -----------------------------
+Serial Number: D-012345 
+, log_time : 2026-04-21 09:00:50, 
+, response: Failed to connect to the device., 
+, Status: Failed, 
+, Time taken: 45.51 seconds
+, -----------------------------
+Serial Number: D-012345 
+, log_time : 2026-04-21 09:01:45, 
+, response: total         used         free       shared      buffers
+
+Mem:        498200        30292       467908            0          256
+
+-/+ buffers:              30036       468164
+
+Swap:            0            0            0, 
+, Status: Passed, 
+, Time taken: 25.17 seconds
+, -----------------------------
+Serial Number: D-0123456 
+, log_time : 2026-04-21 09:02:31, 
+, response: Failed to connect to the device., 
+, Status: Failed, 
+, Time taken: 64.79 seconds
+, -----------------------------
+Serial Number: D-012345 
+, log_time : 2026-04-21 09:03:41, 
+, response: total         used         free       shared      buffers
+
+Mem:        498200        30300       467900            0          256
+
+-/+ buffers:              30044       468156
+
+Swap:            0            0            0, 
+, Status: Passed, 
+, Time taken: 46.85 seconds
+, -----------------------------
+Serial Number: D-012345 
+, log_time : 2026-04-21 09:05:33, 
+, response: Failed to connect to the device., 
+, Status: Failed, 
+, Time taken: 46.10 seconds
+, -----------------------------
+Serial Number: D-0123456 
+, log_time : 2026-04-21 09:06:35, 
+, response: total         used         free       shared      buffers
+
+Mem:        498200        30208       467992            0          256
+
+-/+ buffers:              29952       468248
+
+Swap:            0            0            0, 
+, Status: Passed, 
+, Time taken: 45.39 seconds
+, -----------------------------
+Serial Number: D-012345 
+, log_time : 2026-04-21 09:07:25, 
+, response: total         used         free       shared      buffers
+
+Mem:        498200        30292       467908            0          256
+
+-/+ buffers:              30036       468164
+
+Swap:            0            0            0, 
+, Status: Passed, 
+, Time taken: 45.08 seconds
+, -----------------------------
+Serial Number: D-0123456 
+, log_time : 2026-04-21 09:09:21, 
+, response: total         used         free       shared      buffers
+
+Mem:        498200        30100       468100            0          256
+
+-/+ buffers:              29844       468356
+
+Swap:            0            0            0, 
+, Status: Passed, 
+, Time taken: 158.90 seconds
+, -----------------------------
+Serial Number: D-0123456 
+, log_time : 2026-04-21 09:12:19, 
+, response: Failed to connect to the device., 
+, Status: Failed, 
+, Time taken: 92.67 seconds
+, -----------------------------
+Serial Number: D-012345 
+, log_time : 2026-04-21 09:14:18, 
+, response: Failed to connect to the device., 
+, Status: Failed, 
+, Time taken: 129.86 seconds
+, -----------------------------
+Serial Number: D-0123456 
+, log_time : 2026-04-21 09:20:09, 
+, response: Failed to connect to the device., 
+, Status: Failed, 
+, Time taken: 119.32 seconds
+, -----------------------------
+Serial Number: D=-01232 
+, log_time : 2026-04-21 09:30:49, 
+, response: Failed to connect to the device., 
+, Status: Failed, 
+, Time taken: 31.09 seconds
+, -----------------------------
+Serial Number: D-012345 
+, log_time : 2026-04-21 09:48:20, 
+, response: Failed to connect to the device., 
+, Status: Failed, 
+, Time taken: 11.63 seconds
+, -----------------------------
+Serial Number: D-012345 
+, log_time : 2026-04-21 09:49:36, 
+, response: Failed to connect to the device., 
+, Status: Failed, 
+, Time taken: 11.52 seconds
+, -----------------------------
+Serial Number: D-012345 
+, log_time : 2026-04-21 10:31:47, 
+, response: Failed to connect to the device., 
+, Status: Failed, 
+, Time taken: 53.78 seconds
+, -----------------------------
+Serial Number: D-012345 
+, log_time : 2026-04-21 10:33:22, 
+, response: Failed to connect to the device., 
+, Status: Failed, 
+, Time taken: 42.21 seconds
+, -----------------------------
+Serial Number: D-0123456 
+, log_time : 2026-04-21 10:40:23, 
+, response: Failed to connect to the device., 
+, Status: Failed, 
+, Time taken: 44.34 seconds
+, -----------------------------
+Serial Number: D-012355 
+, log_time : 2026-04-21 10:42:17, 
+, response: Failed to connect to the device., 
+, Status: Failed, 
+, Time taken: 43.30 seconds
+, -----------------------------
+Serial Number: D-012345 
+, log_time : 2026-04-21 12:17:00, 
+, response: total         used         free       shared      buffers
+
+Mem:        498200        30160       468040            0          256
+
+-/+ buffers:              29904       468296
+
+Swap:            0            0            0, 
+, Status: Passed, 
+, Time taken: 125.20 seconds
+, -----------------------------
+Serial Number: D-012345 
+, log_time : 2026-04-21 12:19:30, 
+, response: total         used         free       shared      buffers
+
+Mem:        498200        30424       467776            0          256
+
+-/+ buffers:              30168       468032
+
+Swap:            0            0            0, 
+, Status: Passed, 
+, Time taken: 56.78 seconds
+, -----------------------------
+Serial Number: D-012345 
+, log_time : 2026-04-21 12:29:51, 
+, response: total         used         free       shared      buffers
+
+Mem:        498200        30480       467720            0          256
+
+-/+ buffers:              30224       467976
+
+Swap:            0            0            0, 
+, Status: Passed, 
+, Time taken: 68.97 seconds
+, -----------------------------
+Serial Number: D-012345 
+, log_time : 2026-04-21 12:33:01, 
+, response: total         used         free       shared      buffers
+
+Mem:        498200        30540       467660            0          256
+
+-/+ buffers:              30284       467916
+
+Swap:            0            0            0, 
+, u-boot Version: 2011.03, 
+, Status: Passed, 
+, Time taken: 50.59 seconds
+, -----------------------------
+Serial Number: D-012345 
+, log_time : 2026-04-21 12:35:39, 
+, response: total         used         free       shared      buffers
+Mem:        498200        30432       467768            0          256
+-/+ buffers:              30176       468024
+Swap:            0            0            0, 
+, u-boot Version: 2011.03, 
+, Status: Passed, 
+, Time taken: 57.64 seconds
+, -----------------------------
+Serial Number: D-012345 
+, log_time : 2026-04-21 12:45:46, 
+, response: total         used         free       shared      buffers
+Mem:        498200        30424       467776            0          256
+-/+ buffers:              30168       468032
+Swap:            0            0            0, 
+, u-boot Version: 2011.03, 
+, Status: Passed, 
+, Time taken: 56.73 seconds
+, -----------------------------
+Serial Number: D-012345 
+, log_time : 2026-04-21 13:08:20, 
+, response: total         used         free       shared      buffers
+Mem:        498200        30548       467652            0          256
+-/+ buffers:              30292       467908
+Swap:            0            0            0, 
+, u-boot Version: 2011.03, 
+, Status: Passed, 
+, Time taken: 53.88 seconds
+, -----------------------------
+Serial Number: D-0123345 
+, log_time : 2026-04-21 13:09:22, 
+, response: total         used         free       shared      buffers
+Mem:        498200        30416       467784            0          256
+-/+ buffers:              30160       468040
+Swap:            0            0            0, 
+, u-boot Version: 2011.03, 
+, Status: Passed, 
+, Time taken: 47.26 seconds
+, -----------------------------
+Serial Number: D-012345 
+, log_time : 2026-04-21 13:14:09, 
+, response: total         used         free       shared      buffers
+Mem:        498200        30416       467784            0          256
+-/+ buffers:              30160       468040
+Swap:            0            0            0, 
+, u-boot Version: 2011.03, 
+, Status: Passed, 
+, Time taken: 52.55 seconds
+, -----------------------------
+Serial Number: D-0123456 
+, log_time : 2026-04-21 13:15:12, 
+, response: total         used         free       shared      buffers
+Mem:        498200        30416       467784            0          256
+-/+ buffers:              30160       468040
+Swap:            0            0            0, 
+, u-boot Version: 2011.03, 
+, Status: Passed, 
+, Time taken: 56.50 seconds
+, -----------------------------
+Serial Number: D-0123344 
+, log_time : 2026-04-21 13:17:10, 
+, response: total         used         free       shared      buffers
+Mem:        498200        30316       467884            0          256
+-/+ buffers:              30060       468140
+Swap:            0            0            0, 
+, u-boot Version: 2011.03, 
+, Status: Passed, 
+, Time taken: 73.02 seconds
+, -----------------------------
+Serial Number: D-01233456 
+, log_time : 2026-04-21 13:18:31, 
+, response: total         used         free       shared      buffers
+Mem:        498200        30308       467892            0          256
+-/+ buffers:              30052       468148
+Swap:            0            0            0, 
+, u-boot Version: 2011.03, 
+, Status: Passed, 
+, Time taken: 79.16 seconds
+, -----------------------------
+Serial Number: D-0123456 
+, log_time : 2026-04-22 09:43:59, 
+, response: total         used         free       shared      buffers
+Mem:        498200        30580       467620            0          256
+-/+ buffers:              30324       467876
+Swap:            0            0            0, 
+, u-boot Version: 2011.03-dirty-dirty, 
+, Status: Failed, 
+, Time taken: 54.46 seconds
+, -----------------------------
+Serial Number: D-012345 
+, log_time : 2026-04-22 09:51:28, 
+, response: total         used         free       shared      buffers
+Mem:        498200        30424       467776            0          256
+-/+ buffers:              30168       468032
+Swap:            0            0            0, 
+, u-boot Version: 2011.03-dirty-dirty, 
+, Status: Failed, 
+, Time taken: 114.35 seconds
+, -----------------------------
+Serial Number: D-0123456 
+, log_time : 2026-04-22 09:58:41, 
+, response: total         used         free       shared      buffers
+Mem:        498200        30548       467652            0          256
+-/+ buffers:              30292       467908
+Swap:            0            0            0, 
+, u-boot Version: 2011.03-dirty-dirty, 
+, Status: Failed, 
+, Time taken: 44.19 seconds
+, -----------------------------
+Serial Number: D-012233 
+, log_time : 2026-04-22 10:10:01, 
+, response: total         used         free       shared      buffers
+Mem:        498200        30432       467768            0          256
+-/+ buffers:              30176       468024
+Swap:            0            0            0, 
+, u-boot Version: 2011.03-dirty-dirty, 
+, Status: Failed, 
+, Time taken: 45.17 seconds
+, -----------------------------
+Serial Number: D-012345 
+, log_time : 2026-04-22 10:14:14, 
+, response: total         used         free       shared      buffers
+Mem:        498200        30424       467776            0          256
+-/+ buffers:              30168       468032
+Swap:            0            0            0, 
+, u-boot Version: 2011.03-dirty, 
+, Status: Failed, 
+, Time taken: 43.38 seconds
+, -----------------------------
+Serial Number: D-0123456 
+, log_time : 2026-04-22 10:17:50, 
+, response: total         used         free       shared      buffers
+Mem:        498200        30548       467652            0          256
+-/+ buffers:              30292       467908
+Swap:            0            0            0, 
+, u-boot Version: 2011.03-dirty, 
+, Status: Passed, 
+, Time taken: 56.21 seconds
+, -----------------------------
